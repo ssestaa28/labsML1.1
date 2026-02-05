@@ -1,0 +1,41 @@
+seed: 42
+
+data:
+  appid: 730
+  language: all
+  filter: recent
+  review_type: all
+  purchase_type: steam
+  num_per_page: 100
+  max_reviews: 8000
+  sleep_sec: 1.0
+  out_dir: data/raw
+  raw_file: reviews_raw.jsonl
+
+preprocess:
+  min_chars: 20
+  max_chars: 4000
+  train_ratio: 0.8
+  out_dir: data/processed
+  train_file: train.csv
+  test_file: test.csv
+
+bpe:
+  vocab_size: 8000
+  model_path: data/processed/bpe.model
+
+train:
+  device: auto
+  epochs: 6
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+  max_len: 256
+  embedding_dim: 128
+  lstm_hidden: 128
+  lstm_layers: 1
+  bidirectional: true
+  dropout: 0.3
+  mlp_hidden: [256, 128]
+  log_dir: runs/steam_sentiment
+  ckpt_path: checkpoints/best.pt
