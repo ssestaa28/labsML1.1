@@ -8,3 +8,14 @@ runs/
 lab5/runs_quick/
 lab6/data/
 lab6/features/
+lab8/data/
+.venv/
+venv/
+.ipynb_checkpoints/
+lab8/data/
+*.pt
+*.pth
+*.npy
+*.npz
+*.gif
+.DS_Store
