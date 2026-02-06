@@ -5,3 +5,4 @@ __pycache__/
 .vscode/
 artifacts/
 runs/
+lab5/runs_quick/
