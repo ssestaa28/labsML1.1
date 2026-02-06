@@ -6,3 +6,5 @@ __pycache__/
 artifacts/
 runs/
 lab5/runs_quick/
+lab6/data/
+lab6/features/
