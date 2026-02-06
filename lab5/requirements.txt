@@ -1,0 +1,10 @@
+torch
+torchvision
+tensorboard
+numpy
+pandas
+tqdm
+scikit-learn
+matplotlib
+umap-learn
+transformers
